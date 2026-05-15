@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Camiseta Azul", "price": 12.85 },
+  { "id": 2, "name": "Caneca de Cerâmica", "price": 24.99 },
+  { "id": 3, "name": "Fone Bluetooth", "price": 159.9 },
+  { "id": 4, "name": "Notebook Gamer", "price": 3899.5 },
+  { "id": 5, "name": "Caderno de Notas", "price": 18.25 },
+  { "id": 6, "name": "Bolsa de Couro", "price": 249.9 },
+  { "id": 7, "name": "Relógio Digital", "price": 199.75 },
+  { "id": 8, "name": "Tênis de Corrida", "price": 329.6 },
+  { "id": 9, "name": "Óculos de Sol", "price": 89.9 },
+  { "id": 10, "name": "Escova de Dentes Elétrica", "price": 139.2 }
+]
